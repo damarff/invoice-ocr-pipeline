@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+invoices/
+data/
+sample_data/*.pdf

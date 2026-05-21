@@ -1,0 +1,17 @@
+llm:
+  endpoint: "https://api.openai.com/v1"
+  model: "gpt-4o-mini"
+  api_key: "${LLM_API_KEY}"
+  temperature: 0.0
+
+pipeline:
+  input_dir: "invoices/"
+  output_file: "data/invoices.csv"
+  poll_interval: 30
+  processed_log: "data/processed_files.json"
+  backup_extracted_images: false
+
+extraction:
+  use_ocr_fallback: true
+  max_retries: 2
+  min_text_length: 20
